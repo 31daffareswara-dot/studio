@@ -1,3 +1,10 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "dashboard-hero",
+      "description": "Abstract physics background with particles and lines",
+      "imageUrl": "https://images.unsplash.com/photo-1612521480535-d31ebad35a67?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhYnN0cmFjdCUyMHBoeXNpY3N8ZW58MHx8fHwxNzYxNjIwMjYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract physics"
+    }
+  ]
 }
